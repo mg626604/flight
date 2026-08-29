@@ -1,0 +1,29 @@
+=== Revision: fuselage-corrected derivatives ===
+Cm_alpha : Week2 -1.1312 -> Revised -0.8567  (published -0.6830); error -65.6% -> -25.4%
+Cy_beta  : Week2 -0.1814 -> Revised -0.7603  (published -0.5640); error +67.8% -> -34.8%
+Cn_beta  : Week2 +0.0802 -> Revised +0.0684  (published +0.0710); error +13.0% -> -3.7%
+
+=== Flight condition & mass data ===
+m=1247.0 kg, W=12233 N, Ix=1285.0, Iy=1825.0, Iz=2667.0 kg.m^2, V=53.6 m/s, qbar=1759.7 Pa
+
+=== Longitudinal dynamic modes ===
+Za=-121.304, Ma=-24.578, Mq=-6.674, Madot=-3.173
+Short period: wn=6.299 rad/s, zeta=0.961
+L/D_trim = 10.97
+Phugoid: wn=0.2588 rad/s, zeta=0.0645
+
+=== Lateral-directional dynamic modes ===
+Nb=7.851, Nr=-0.773, Yb=-18.348
+Dutch roll: wn=2.802 rad/s, zeta=0.199
+Lp=-12.806 1/s -> Roll time constant tau=0.0781 s
+Spiral: numerator=0.000101, denominator=0.044530
+Spiral: lambda=4.153258e-04 1/s -> t_double=1668.9 s (27.8 min), DIVERGENT
+
+=== Control derivatives (dimensional) ===
+M_de=-34.427 rad/s^2 per rad elevator
+L_da=29.798 rad/s^2 per rad aileron
+N_dr=-8.614 rad/s^2 per rad rudder
+
+Illustrative steady/peak response amplitudes:
+Elevator step -5 deg -> peak q ~ -4.34 deg/s (short-period 2nd order)
+Aileron step 10 deg -> steady roll rate p_ss = 23.27 deg/s
